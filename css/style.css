@@ -1,0 +1,151 @@
+/* ===============================
+   GLOBAL RESET
+=================================*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: hidden;
+  background: black;
+}
+
+/* ===============================
+   START SCREEN
+=================================*/
+#start-screen {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to bottom, #021e3a, #003c5f);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  z-index: 10;
+}
+
+#start-screen h1 {
+  font-size: 48px;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
+
+#start-btn {
+  padding: 15px 40px;
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #00bfff;
+  color: white;
+  transition: 0.2s ease;
+}
+
+#start-btn:hover {
+  background-color: #0099cc;
+  transform: scale(1.05);
+}
+
+/* ===============================
+   GAME CONTAINER
+=================================*/
+#game-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("assets/images/ocean.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  display: none;
+}
+
+/* ===============================
+   PLAYER
+=================================*/
+#player {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background-image: url("assets/images/player.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  transition: transform 0.1s linear;
+}
+
+/* ===============================
+   FISH
+=================================*/
+.fish {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background-image: url("assets/images/fish.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* ===============================
+   SHARK
+=================================*/
+.shark {
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  background-image: url("assets/images/shark.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  transition: transform 0.2s linear;
+}
+
+/* ===============================
+   EXIT ZONE
+=================================*/
+#exit-zone {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border: 4px dashed white;
+  border-radius: 12px;
+  display: none;
+}
+
+/* ===============================
+   UI PANEL
+=================================*/
+#ui {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  color: white;
+  font-size: 18px;
+  z-index: 5;
+}
+
+/* ===============================
+   OXYGEN BAR
+=================================*/
+#oxygen-container {
+  width: 200px;
+  height: 20px;
+  border: 2px solid white;
+  margin-top: 8px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+#oxygen-bar {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(to right, #00ffcc, #0077ff);
+  transition: width 0.2s linear;
+}
